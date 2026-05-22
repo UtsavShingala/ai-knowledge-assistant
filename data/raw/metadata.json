@@ -1,0 +1,207 @@
+[
+  {
+    "filename": "company-overview.md",
+    "title": "About Verdant Edge Consulting",
+    "type": "faq",
+    "tags": [
+      "company",
+      "about",
+      "overview"
+    ],
+    "date": "2024-03-12",
+    "word_count": 271
+  },
+  {
+    "filename": "pricing-engagement-faq.md",
+    "title": "Pricing and Engagement Models FAQ",
+    "type": "faq",
+    "tags": [
+      "pricing",
+      "engagement",
+      "contracts",
+      "faq"
+    ],
+    "date": "2025-09-04",
+    "word_count": 306
+  },
+  {
+    "filename": "client-onboarding-faq.md",
+    "title": "Client Onboarding FAQ",
+    "type": "faq",
+    "tags": [
+      "onboarding",
+      "clients",
+      "faq"
+    ],
+    "date": "2025-06-21",
+    "word_count": 320
+  },
+  {
+    "filename": "data-privacy-faq.md",
+    "title": "Data Privacy and Confidentiality FAQ",
+    "type": "faq",
+    "tags": [
+      "privacy",
+      "confidentiality",
+      "data",
+      "faq",
+      "compliance"
+    ],
+    "date": "2026-02-10",
+    "word_count": 326
+  },
+  {
+    "filename": "service-ghg-inventory.md",
+    "title": "Service: GHG Emissions Inventory",
+    "type": "service",
+    "tags": [
+      "ghg",
+      "emissions",
+      "scope-1",
+      "scope-2",
+      "scope-3",
+      "service"
+    ],
+    "date": "2025-01-15",
+    "word_count": 310
+  },
+  {
+    "filename": "service-esg-reporting.md",
+    "title": "Service: ESG Reporting and Disclosure",
+    "type": "service",
+    "tags": [
+      "esg",
+      "reporting",
+      "csrd",
+      "gri",
+      "cdp",
+      "service"
+    ],
+    "date": "2025-11-08",
+    "word_count": 320
+  },
+  {
+    "filename": "service-net-zero-strategy.md",
+    "title": "Service: Net-Zero Strategy and Roadmapping",
+    "type": "service",
+    "tags": [
+      "net-zero",
+      "strategy",
+      "sbti",
+      "decarbonization",
+      "service"
+    ],
+    "date": "2025-04-22",
+    "word_count": 291
+  },
+  {
+    "filename": "service-supply-chain-decarb.md",
+    "title": "Service: Supply Chain Decarbonization",
+    "type": "service",
+    "tags": [
+      "supply-chain",
+      "scope-3",
+      "decarbonization",
+      "procurement",
+      "service"
+    ],
+    "date": "2025-08-30",
+    "word_count": 288
+  },
+  {
+    "filename": "sop-client-data-collection.md",
+    "title": "SOP: Client Data Collection for Carbon Inventories",
+    "type": "sop",
+    "tags": [
+      "sop",
+      "data-collection",
+      "process",
+      "carbon"
+    ],
+    "date": "2024-10-05",
+    "word_count": 316
+  },
+  {
+    "filename": "sop-internal-qa-review.md",
+    "title": "SOP: Internal QA Review of ESG Deliverables",
+    "type": "sop",
+    "tags": [
+      "sop",
+      "qa",
+      "review",
+      "esg",
+      "quality"
+    ],
+    "date": "2025-05-14",
+    "word_count": 300
+  },
+  {
+    "filename": "sop-project-kickoff.md",
+    "title": "SOP: Project Kickoff and Charter",
+    "type": "sop",
+    "tags": [
+      "sop",
+      "project-management",
+      "kickoff",
+      "charter"
+    ],
+    "date": "2024-07-18",
+    "word_count": 269
+  },
+  {
+    "filename": "sop-emission-factor-management.md",
+    "title": "SOP: Emission Factor Selection and Versioning",
+    "type": "sop",
+    "tags": [
+      "sop",
+      "emission-factors",
+      "carbon",
+      "methodology"
+    ],
+    "date": "2026-01-09",
+    "word_count": 281
+  },
+  {
+    "filename": "guide-scope3-categories.md",
+    "title": "Technical Guide: GHG Protocol Scope 3 Categories Explained",
+    "type": "guide",
+    "tags": [
+      "scope-3",
+      "ghg-protocol",
+      "technical",
+      "guide",
+      "categories"
+    ],
+    "date": "2025-03-25",
+    "word_count": 314
+  },
+  {
+    "filename": "guide-sbti-submission.md",
+    "title": "Technical Guide: SBTi Target Submission Process",
+    "type": "guide",
+    "tags": [
+      "sbti",
+      "targets",
+      "technical",
+      "guide",
+      "submission"
+    ],
+    "date": "2026-03-02",
+    "word_count": 341
+  },
+  {
+    "filename": "guide-csrd-esrs.md",
+    "title": "Technical Guide: CSRD and ESRS Reporting Requirements",
+    "type": "guide",
+    "tags": [
+      "csrd",
+      "esrs",
+      "eu",
+      "technical",
+      "guide",
+      "regulation"
+    ],
+    "date": "2026-04-15",
+    "word_count": 347
+  }
+]

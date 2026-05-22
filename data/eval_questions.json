@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q01",
+    "category": "faq",
+    "question": "What office locations does Verdant Edge Consulting have?",
+    "expected_source": "company-overview.md"
+  },
+  {
+    "id": "q02",
+    "category": "faq",
+    "question": "What are your payment terms for invoices?",
+    "expected_source": "pricing-engagement-faq.md"
+  },
+  {
+    "id": "q03",
+    "category": "faq",
+    "question": "What do clients need to provide before the kickoff workshop?",
+    "expected_source": "client-onboarding-faq.md"
+  },
+  {
+    "id": "q04",
+    "category": "faq",
+    "question": "Do you use client data to train AI models?",
+    "expected_source": "data-privacy-faq.md"
+  },
+  {
+    "id": "q05",
+    "category": "service",
+    "question": "What methodology do you follow for GHG emissions inventories?",
+    "expected_source": "service-ghg-inventory.md"
+  },
+  {
+    "id": "q06",
+    "category": "service",
+    "question": "Which ESG reporting frameworks do you support?",
+    "expected_source": "service-esg-reporting.md"
+  },
+  {
+    "id": "q07",
+    "category": "service",
+    "question": "How do you build a net-zero strategy and what is the MACC?",
+    "expected_source": "service-net-zero-strategy.md"
+  },
+  {
+    "id": "q08",
+    "category": "sop",
+    "question": "What review levels exist for QA of ESG deliverables?",
+    "expected_source": "sop-internal-qa-review.md"
+  },
+  {
+    "id": "q09",
+    "category": "guide",
+    "question": "Which Scope 3 category covers use of sold products?",
+    "expected_source": "guide-scope3-categories.md"
+  },
+  {
+    "id": "q10",
+    "category": "guide",
+    "question": "Who is in scope for CSRD reporting under the EU directive?",
+    "expected_source": "guide-csrd-esrs.md"
+  }
+]

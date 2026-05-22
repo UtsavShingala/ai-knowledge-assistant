@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+chromadb
+sentence-transformers
+pymupdf
+python-docx
+pandas
+schedule
+beautifulsoup4
+requests
+python-dotenv
+groq
