@@ -5,6 +5,8 @@ documents (PDF, DOCX, HTML, CSV, plain text, web pages), indexes them
 into a local vector store, and answers natural-language questions with
 citations to the source material.
 
+## Demo Video - https://drive.google.com/drive/folders/1j6gllQ0nPVbpIMh1y4kvN0_L_2qrFPLu
+
 ## Architecture
 
 End-to-end pipeline from source documents to the chat UI:
